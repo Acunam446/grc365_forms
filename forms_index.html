@@ -11,7 +11,7 @@
 			font-family: badcomic;
 			src: url("BadComic-Regular.ttf");
 		} body {
-			background: #adb7d1;
+			background:#17235d;
 		} h1 {
 			text-align: center;
 			font-weight: normal;
@@ -22,8 +22,8 @@
 			padding: 24px;
 			background: white;
 			margin: 36px auto;
-			border: 1px solid darkblue;
-			box-shadow: 2px 3px 6px #7987ab;
+			border: 1px solid black;
+			box-shadow: 2px 3px 6px #000b39;
 			border-radius: 18px;
 			font:14pt/1.2em badcomic;
 		} fieldset {
@@ -34,7 +34,7 @@
         	margin-bottom: 12px;
 		} select {
 			width: 50%;
-			font: 12pt/1.4em badcomic;
+			font: 14pt/1.4em badcomic;
 			padding: 3px 6px;
 		} textarea {
 			width: 98%;
@@ -47,13 +47,32 @@
 			height: 40px;
 			align-content: center;
 			background: lightgray;
-			font: 12pt/1.4em Roboto;
+			font: 14pt/1.4em Roboto;
 			display: block;
 			margin: 12px auto;
 			border-radius: 6px;
 			border: 1px solid gray;
 		} input [type="submit"]:hover {
 			box-shadow: 2px 3px 6px gray;
+		} ul {
+			width: 950px;
+			height: 50px;
+			text-align: center;
+			margin: 36px auto;
+			display: grid;
+			grid-template: auto;
+		} li {
+			list-style: none;
+			font: 12pt/3em badcomic;
+			text-align: center;
+			background: #3f9ff2;
+			border-radius: 12px;
+			margin: 3px;
+		} a {
+			text-decoration: none;
+			color: black;
+		} a li:hover {
+			background: #ccffff;
 		}
 	</style>
 </head>
@@ -109,5 +128,8 @@
 		<textarea></textarea><br/>
 		<input type="submit"/><br/>
 	</form>
+	<ul>
+		<a href="../Homepage.html"><li>Home</li></a>
+	</ul>
 </body>
 </html>
